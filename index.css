@@ -117,19 +117,19 @@
 #site #screen .glow:hover,#site #screen :is(.react:hover+.lit,.react:hover+picture .lit)
 	{filter:drop-shadow(0 0 10px white)!important}
 
-#site #screen :is(h3,p) :is(span,em):not(.frame,.space)
+#site #screen :is(h3,p) :is(span,em):not(.frame,.space,.white)
 	{text-shadow:0 0 white,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red!important}
 
-#site #screen h1 span
+#site #screen h1 span,#site #screen .white
 	{text-shadow:0 0 .08em white,0 0 .08em white,0 0 .08em white,0 0 .08em white,0 0 .16em black,0 0 .16em black,0 0 .16em black,0 0 .16em black!important}
 
 #site #screen h2 span
 	{text-shadow:0 0 white,0 0 .16em blue,0 0 .16em blue,0 0 .16em blue,0 0 .16em blue,0 0 .16em blue,0 0 .16em blue,0 0 .16em blue,0 0 .16em blue!important}
 
-#site #screen :is(h3,p) :is(span,em):not(.frame,.space)::selection
+#site #screen :is(h3,p) :is(span,em):not(.frame,.space,.white)::selection
 	{text-shadow:0 0 black,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red,0 0 .16em red!important}
 
-#site #screen h1 span::selection
+#site #screen h1 span::selection,#site #screen .white::selection
 	{text-shadow:0 0 black,0 0 .08em white,0 0 .08em white,0 0 .08em white,0 0 .08em white,0 0 .16em black,0 0 .16em black,0 0 .16em black,0 0 .16em black!important}
 
 #site #screen h2 span::selection
@@ -205,19 +205,19 @@
 	@media (min-width:1921px)
 		{
 		#site #screen .frame{width:calc(50vw - 42px)!important}
-		#site #screen :is(.react,.shape,.lit){height:28.125vw!important}
+		#site #screen :is(.react,.shape,.lit):not(.standard){height:28.125vw!important}
 		}
 
 	@media (min-width:641px) and (max-width:1920px)
 		{
 		#site #screen .frame{width:calc(35vw + 246px)!important}
-		#site #screen :is(.react,.shape,.lit){height:calc(19.6875vw + 162px)!important}
+		#site #screen :is(.react,.shape,.lit):not(.standard){height:calc(19.6875vw + 162px)!important}
 		}
 
 	@media (max-width:640px)
 		{
 		#site #screen .frame{width:calc(80vw - 42px)!important}
-		#site #screen :is(.react,.shape,.lit){height:45vw!important}
+		#site #screen :is(.react,.shape,.lit):not(.standard){height:45vw!important}
 		}
 
 	@media (max-aspect-ratio:156/100)
