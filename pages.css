@@ -28,8 +28,6 @@
 	{color-scheme:only light!important;
 	background-color:transparent!important}
 
-#site #screen img:not(.lost){height:100vh!important}
-
 #site #screen :not(img){filter:none!important}
 #site #screen ::selection{color:black!important}
 
@@ -42,6 +40,12 @@
 
 #site #screen a:not(hover)+picture>.lost{filter:drop-shadow(0 0 5px white)!important}
 #site #screen a:hover+picture>.lost{filter:drop-shadow(0 0 10px white)!important}
+
+
+#site #screen img:not(.lost)
+	{height:100vh!important;
+	padding:50px 0!important
+	}
 
 #site #screen :is(h1,p)
 	{font-family:cambria!important;
